@@ -1,0 +1,56 @@
+/* app/CalendarDisplay.css */
+.calendar-wrapper {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.calendar-wrapper h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.calendar-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 колонок для дней недели */
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.calendar-header-cell {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 колонок */
+  gap: 5px; /* Расстояние между ячейками */
+}
+
+.calendar-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px; /* Высота ячейки */
+  border: 1px solid #eee;
+  border-radius: 4px;
+  background-color: #fff;
+  box-sizing: border-box; /* Чтобы padding и border не увеличивали размер */
+}
+
+.calendar-cell.empty {
+  background-color: transparent; /* Пустые ячейки без фона */
+  border: none;
+}
+
+.calendar-error {
+  color: #e74c3c;
+  font-weight: bold;
+}

@@ -1,26 +1,45 @@
-@import "tailwindcss";
+/* app/globals.css */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ... (Ваши другие глобальные стили) ... */
+
+/* Стили для навигации */
+.main-nav {
+  background-color: #333; /* Темный фон */
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-bottom: 20px; /* Отступ снизу, чтобы отделить от контента */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Легкая тень */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.main-nav ul {
+  list-style: none; /* Убираем маркеры списка */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Размещаем элементы горизонтально */
+  justify-content: center; /* Центрируем элементы по горизонтали */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.main-nav li {
+  margin: 0 15px; /* Отступы между ссылками */
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.main-nav a {
+  color: #fff; /* Белый цвет текста */
+  text-decoration: none; /* Убираем подчеркивание */
+  font-weight: 500; /* Жирный шрифт */
+  padding: 8px 15px; /* Внутренние отступы для ссылок */
+  border-radius: 5px; /* Закругленные углы */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Плавный переход */
+  display: inline-block; /* Чтобы padding работал корректно */
+}
+
+.main-nav a:hover {
+  background-color: #555; /* Более темный фон при наведении */
+}
+
+/* Стиль для активной ссылки (подсветка текущей страницы) */
+.active-link {
+  background-color: #007bff; /* Голубой фон для активной ссылки */
+  color: #fff;
+  font-weight: bold;
 }

@@ -1,0 +1,71 @@
+/* app/UserDetails.module.css */
+.userDetailsContainer {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  margin-top: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.userDetailsContainer h2 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.userDetailsContainer p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.userDetailsContainer p strong {
+  display: inline-block;
+  width: 80px;
+  color: #333;
+  margin-right: 10px;
+}
+
+.noUserSelected {
+  text-align: center;
+  font-size: 16px;
+  color: #777;
+  padding: 30px;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+}
+
+.loadingMessage {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  padding: 30px;
+}
+
+.errorMessage {
+  text-align: center;
+  font-size: 16px;
+  color: #e74c3c;
+  padding: 30px;
+}
+
+.postsButton {
+  display: block; /* Чтобы кнопка была по центру */
+  width: 80%;
+  margin: 20px auto 0 auto; /* Отступ сверху и центрирование */
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.postsButton:hover {
+  background-color: #0056b3;
+}

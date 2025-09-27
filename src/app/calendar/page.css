@@ -1,0 +1,19 @@
+/* app/calendar/page.css */
+.calendar-page-container { /* Контейнер для всего содержимого страницы */
+  /* Можно применить стили, например: */
+  text-align: center;
+  padding: 20px;
+}
+
+/* Стили для заголовка страницы */
+.calendar-page-container h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Стили для самого календаря (если нужно что-то специфичное для этой страницы) */
+.calendar-wrapper {
+  /* ... (Ваши стили для .calendar-wrapper) ... */
+  width: 100%; /* Занимает всю ширину родительского элемента */
+}
